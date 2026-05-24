@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "361207147299",
+    "project_id": "fashion-store-pink-ui-project",
+    "storage_bucket": "fashion-store-pink-ui-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361207147299:android:d956911cf2ece6b8323a96",
+        "android_client_info": {
+          "package_name": "com.fashionpink.store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE4mYw6zljnBstq5ro6YOcfCOn-vmbyJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

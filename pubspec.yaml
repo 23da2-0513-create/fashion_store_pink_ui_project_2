@@ -1,0 +1,46 @@
+name: fashion_store_pink_ui
+description: Fashion Store Flutter Phase 1 UI project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  firebase_core: ^4.9.0
+  firebase_auth: ^6.5.1
+  cloud_firestore: ^6.4.1
+  firebase_storage: ^13.4.1
+  image_picker: ^1.2.2
+  image_cropper: ^11.0.0
+  cached_network_image: ^3.4.1
+  intl: ^0.20.2
+  uuid: ^4.5.3
+  shared_preferences: ^2.5.5
+  google_fonts: ^8.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/images/
+    - assets/images/banners/
+    - assets/onboarding/
+    - assets/backgrounds/
+    - assets/products/
+    - assets/products/women_dress/
+    - assets/products/men_shirt/
+    - assets/products/kids_wear/
+    - assets/products/shoes/
+    - assets/products/bags/
+    - assets/products/accessories/
+    - assets/products/cosmetic/

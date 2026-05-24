@@ -1,0 +1,45 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "fashion-store-pink-ui-project",
+          "appId": "1:361207147299:android:d956911cf2ece6b8323a96",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "fashion-store-pink-ui-project",
+          "configurations": {
+            "android": "1:361207147299:android:d956911cf2ece6b8323a96",
+            "ios": "1:361207147299:ios:3df3e2cd36161d7f323a96",
+            "macos": "1:361207147299:ios:3df3e2cd36161d7f323a96",
+            "web": "1:361207147299:web:9013c38ec61464ac323a96",
+            "windows": "1:361207147299:web:62b52944d1dc4113323a96"
+          }
+        }
+      }
+    }
+  }
+}
